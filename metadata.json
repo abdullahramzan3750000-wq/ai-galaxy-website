@@ -1,0 +1,6 @@
+{
+  "name": "AI Galaxy",
+  "description": "Discover the Universe of Artificial Intelligence — explore, filter, compare, and curate 20+ leading AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

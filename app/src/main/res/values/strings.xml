@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AI Galaxy</string>
+    <string name="app_tagline">Discover the Universe of Artificial Intelligence</string>
+    <string name="hero_title">Discover the Universe of AI</string>
+    <string name="hero_subtitle">Explore, filter, and compare 20+ verified AI tools across chatbots, image, video, audio, coding, and productivity.</string>
+    <string name="independence_disclaimer">AI Galaxy is an independent discovery directory and is not affiliated with, endorsed by, or officially connected to any listed AI provider.</string>
+    <string name="membership_disclaimer">Galaxy Pro unlocks AI Galaxy discovery, organization, and educational features only. It does not include subscriptions to third-party AI services.</string>
+</resources>
